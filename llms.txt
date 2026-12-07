@@ -1,0 +1,9 @@
+# /VS DENTAL/
+
+Canonical Origin: https://haseeb-demo.github.io/vs-dental
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/vs-dental/llms-full.txt): Complete page content in markdown format.
+- [sitemap.xml](https://haseeb-demo.github.io/vs-dental/sitemap.xml): XML sitemap for search engines and crawlers.
+- [robots.txt](https://haseeb-demo.github.io/vs-dental/robots.txt): Crawler rules and permissions.
